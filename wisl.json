@@ -33,5 +33,17 @@
         "checkout_yearly": "https://checkout.dodopayments.com/buy/pdt_0Nu8KrblSB6YrKmzDHFFs"
       }
     }
-  }
+  },
+  "builds": {
+    "mac": {
+      "url": "https://github.com/slenderongithub/lisn-app/releases/download/v0.2.0/wisl-0.2.0-mac.zip",
+      "sha256": "02e1f762445d81cb0b737e3bacae1c796228d006a8d364b6625eac53e602cff3"
+    }
+  },
+  "notes": [
+    "wisl now updates itself",
+    "wisl Cloud: speech to text on a server, with nothing to download",
+    "Speak a thought from any app with one shortcut",
+    "A new first run, and each plan arrives on its own wave"
+  ]
 }
