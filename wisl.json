@@ -1,0 +1,37 @@
+{
+  "version": "0.2.0",
+  "download": "https://github.com/slenderongithub/lisn-app/releases/latest",
+  "cloud": {
+    "server": "https://wisl.shubhadeep.me",
+    "offer": null,
+    "plans": {
+      "pro": {
+        "monthly": 7,
+        "yearly": 72,
+        "inr_monthly": 599,
+        "inr_yearly": 5988,
+        "hours": 40,
+        "checkout_monthly": "https://checkout.dodopayments.com/buy/pdt_0Nu8KrLOs3gh6nryCSGSS",
+        "checkout_yearly": "https://checkout.dodopayments.com/buy/pdt_0Nu8KrPAJSYML0a4uiKyJ"
+      },
+      "max": {
+        "monthly": 14,
+        "yearly": 144,
+        "inr_monthly": 1199,
+        "inr_yearly": 11988,
+        "hours": 60,
+        "checkout_monthly": "https://checkout.dodopayments.com/buy/pdt_0Nu8KrSDB5Ih9XTYGyCX7",
+        "checkout_yearly": "https://checkout.dodopayments.com/buy/pdt_0Nu8KrVZhR0mIw6hoXAff"
+      },
+      "ultra": {
+        "monthly": 24,
+        "yearly": 240,
+        "inr_monthly": 2199,
+        "inr_yearly": 23988,
+        "hours": 80,
+        "checkout_monthly": "https://checkout.dodopayments.com/buy/pdt_0Nu8KrYgJ1eLdzH4uJ17x",
+        "checkout_yearly": "https://checkout.dodopayments.com/buy/pdt_0Nu8KrblSB6YrKmzDHFFs"
+      }
+    }
+  }
+}
