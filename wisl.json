@@ -37,7 +37,7 @@
   "builds": {
     "mac": {
       "url": "https://github.com/slenderongithub/lisn-app/releases/download/v0.2.0/wisl-0.2.0-mac.zip",
-      "sha256": "caf8e84beda5826301f3d88f822eb3ce7c3f47d37c237cc8a729cdd4a93cc8ed"
+      "sha256": "318a2bf6e2501d9ed72bd88b1991d25f09d9b3e578ec71cc486517cbe382d7a3"
     }
   },
   "notes": [
@@ -46,6 +46,7 @@
     "Speak a thought from any app with one shortcut",
     "Settings has Auto, Light and Dark, with a reveal between them",
     "Settings pages fit the window; the Betta canvas leads the gallery",
-    "A new first run, and each plan arrives on its own wave"
+    "A new first run, and each plan arrives on its own wave",
+    "The graph is easier to read with many notes, and runs under the nav"
   ]
 }
