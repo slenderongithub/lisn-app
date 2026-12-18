@@ -37,13 +37,15 @@
   "builds": {
     "mac": {
       "url": "https://github.com/slenderongithub/lisn-app/releases/download/v0.2.0/wisl-0.2.0-mac.zip",
-      "sha256": "02e1f762445d81cb0b737e3bacae1c796228d006a8d364b6625eac53e602cff3"
+      "sha256": "caf8e84beda5826301f3d88f822eb3ce7c3f47d37c237cc8a729cdd4a93cc8ed"
     }
   },
   "notes": [
     "wisl now updates itself",
     "wisl Cloud: speech to text on a server, with nothing to download",
     "Speak a thought from any app with one shortcut",
+    "Settings has Auto, Light and Dark, with a reveal between them",
+    "Settings pages fit the window; the Betta canvas leads the gallery",
     "A new first run, and each plan arrives on its own wave"
   ]
 }
